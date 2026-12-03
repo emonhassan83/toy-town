@@ -5,9 +5,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node init && node src/server.js",
+    "start": "node src/server.js",
     "server": "nodemon src/server.js",
-    "build": "node init && node -e \"console.log('Server build complete.')\"",
+    "build": "node -e \"console.log('Server build complete.')\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

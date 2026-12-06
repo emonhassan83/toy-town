@@ -5,9 +5,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node src/server.js",
+    "start": "node init && node src/server.js",
     "server": "nodemon src/server.js",
-    "build": "node -e \"console.log('Server build complete.')\"",
+    "build": "node init && node -e \"console.log('Server build complete.')\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -24,7 +24,7 @@
     "http-status": "^1.7.4",
     "jsonwebtoken": "^9.0.2",
     "mongodb": "^5.5.0",
-    "mongoose": "^8.2.2",
+    "mongoose": "^8.24.10",
     "nodemailer": "^10.2.1",
     "zod": "^4.6.7"
   },
